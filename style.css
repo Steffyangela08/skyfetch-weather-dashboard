@@ -84,3 +84,87 @@ h1 {
     width: 100px;
     height: 100px;
 }
+
+/* Style .search-section */
+.search-section {
+    margin-bottom: 30px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; /* makes it responsive */
+}
+
+/* Style #city-input */
+#city-input {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 2px solid #ddd;
+    flex: 1;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+/* Input focus state */
+#city-input:focus {
+    border-color: #4facfe;
+}
+
+/* Style #search-btn */
+#search-btn {
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+/* Button hover effect */
+#search-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Style .error-message */
+.error-message {
+    background: #ffe4e6;        /* light red/pink */
+    color: #b91c1c;             /* dark red text */
+    padding: 15px 20px;
+    border-radius: 10px;
+    border-left: 6px solid #dc2626; /* thick red border */
+    font-size: 1rem;
+    margin-top: 15px;
+}
+
+/* Spinner circle */
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #667eea;
+    border-radius: 50%;
+    
+    /* Apply spinning animation */
+    animation: spin 1s linear infinite;
+}
+
+/* Spin animation */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Container to center spinner and text */
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
